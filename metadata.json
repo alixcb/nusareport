@@ -1,0 +1,6 @@
+{
+  "name": "NusaReport",
+  "description": "Aplikasi portal berita online nusareport.com dengan navigasi cepat ala Tribunnews, rubrik lengkap, video liputan, simpan berita offline, dan tema warna yang dapat disesuaikan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
